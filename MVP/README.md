@@ -4,9 +4,9 @@
 
 [申请成为 KWDB MVP](https://zzqonnd3sc.feishu.cn/share/base/form/shrcnq6E04iZ7YvfYqYFEovFFmc)
 
-## 2025 KWDB MVP
+## 2026 KWDB MVP
 
-![MVP](../figures/MVP.jpg)
+![MVP](../figures/MVP2026.jpg)
 
 ## 🏅 参与资格要求
 
