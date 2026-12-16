@@ -20,7 +20,7 @@
 | 窦志彤   | 委员     |    
 | 史大义   | 委员     | 
 | 张炜刚   | 委员     | 
-| 周幸骏   | 委员     | 
+| 赵衎衎   | 委员     | 
 
 
 ## **Maintainer**
@@ -35,11 +35,11 @@
 
 | **姓名** | **邮箱**                                          |
 | -------- | ------------------------------------------------- |
-| 窦志彤   | [sql@kwdb.org.cn](mailto:sql@kwdb.org.cn)         |
+| 任艳征   | [sql@kwdb.org.cn](mailto:sql@kwdb.org.cn)         |
 | 史大义   | [aiot@kwdb.org.cn](mailto:aiot@kwdb.org.cn)       |
 | 张炜刚   | [storage@kwdb.org.cn](mailto:storage@kwdb.org.cn) |
-| 周幸骏   | [deploy@kwdb.org.cn](mailto:deploy@kwdb.org.cn) |
-| 梁瑞     | [docs@kwdb.org.cn](mailto:docs@kwdb.org.cn)       |
+| 赵衎衎   | [deploy@kwdb.org.cn](mailto:deploy@kwdb.org.cn) |
+| 肖园园   | [docs@kwdb.org.cn](mailto:docs@kwdb.org.cn)       |
 
 ## **Committer**
 
@@ -53,19 +53,19 @@
 
 | **姓名** | **邮箱**                                          |
 | -------- | -------------------------------------------------|
-| 江磊     | [sql@kwdb.org.cn](mailto:sql@kwdb.org.cn)         |
 | 王世航   | [sql@kwdb.org.cn](mailto:sql@kwdb.org.cn)         |
-| 任艳征   | [sql@kwdb.org.cn](mailto:sql@kwdb.org.cn)         | 
+| 荣天杨   | [sql@kwdb.org.cn](mailto:sql@kwdb.org.cn)         | 
 | 冯友旭   | [aiot@kwdb.org.cn](mailto:aiot@kwdb.org.cn)       |
 | 张彦光   | [aiot@kwdb.org.cn](mailto:aiot@kwdb.org.cn)       |
-| 赵春泽   | [aiot@kwdb.org.cn](mailto:aiot@kwdb.org.cn)       |
+| 缪艺玮   | [aiot@kwdb.org.cn](mailto:aiot@kwdb.org.cn)       |
 | 李盟     | [storage@kwdb.org.cn](mailto:storage@kwdb.org.cn) |
 | 梁波     | [storage@kwdb.org.cn](mailto:storage@kwdb.org.cn) |
 | 赵钦虎   | [storage@kwdb.org.cn](mailto:storage@kwdb.org.cn) |
 | 管延信   | [storage@kwdb.org.cn](mailto:storage@kwdb.org.cn) |
-| 王瀚墨   | [deploy@kwdb.org.cn](mailto:deploy@kwdb.org.cn)   |
+| 张子睿   | [storage@kwdb.org.cn](mailto:storage@kwdb.org.cn) |
 | 宋星     | [deploy@kwdb.org.cn](mailto:deploy@kwdb.org.cn)   |
-| 孟焕丽   | [docs@kwdb.org.cn](mailto:docs@kwdb.org.cn)       |
+| 肖园园   | [docs@kwdb.org.cn](mailto:docs@kwdb.org.cn)   |
+| 杜守志   | [docs@kwdb.org.cn](mailto:docs@kwdb.org.cn)   |
 
 ## **Contributor**
 
@@ -109,7 +109,7 @@
 
 | **姓名** | **邮箱**                                           |
 | -------- | -------------------------------------------------- |
-| 余静     | [demand@kwdb.org.cn](mailto:demand@kaiwudb.org.cn) |
+| 肖园园     | [demand@kwdb.org.cn](mailto:demand@kaiwudb.org.cn) |
 
 ## **Ambassador**
 
@@ -124,4 +124,4 @@
 | **姓名** | **邮箱**                                                   |
 | -------- | ----------------------------------------------------------|
 | 窦志彤   | [ambassador@kwdb.org.cn](mailto:Ambassador@kaiwudb.org.cn) |
-| 吴昱     | [ambassador@kwdb.org.cn](mailto:Ambassador@kaiwudb.org.cn) |
+| 李超     | [ambassador@kwdb.org.cn](mailto:Ambassador@kaiwudb.org.cn) |
